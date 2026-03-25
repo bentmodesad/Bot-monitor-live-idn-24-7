@@ -1,0 +1,19 @@
+{
+  "bot": {
+    "name": "JKT48 Live Monitor",
+    "prefix": "!",
+    "status": "🔴 Live JKT48 | !help"
+  },
+  "music": {
+    "enabled": true,
+    "volume": 70,
+    "jkt48_songs": true
+  },
+  "features": {
+    "live_monitor": true,
+    "favorites": true,
+    "stats": true,
+    "music_player": true
+  },
+  "check_interval": 300
+}
